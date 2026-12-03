@@ -5,6 +5,9 @@
 https://github.com/djmax-in/openapi/wiki
 
 # 변경 내역
+#### 2026. 12. 3
+- [기록 등록 API](https://github.com/djmax-in/openapi/wiki/%EA%B8%B0%EB%A1%9D-%EB%93%B1%EB%A1%9D-API)에 하드/맥스저지 성과 등록용 `judge` 필드 추가
+
 #### 2026. 6. 21
 - [유저 티어 조회 API V2](https://github.com/djmax-in/openapi/wiki/%EC%9C%A0%EC%A0%80-%ED%8B%B0%EC%96%B4-%EC%A1%B0%ED%9A%8C-API-V2) 에 `OPEN API 조회토큰`으로 조회 기능 추가, `userNo`, `nickname` 응답 추가
 - [유저 DJ CLASS 조회 API V2](https://github.com/djmax-in/openapi/wiki/%EC%9C%A0%EC%A0%80-DJ-CLASS-%EC%A1%B0%ED%9A%8C-API-V2) 에 `OPEN API 조회토큰`으로 조회 기능 추가 `userNo`, `nickname` 응답 추가
